@@ -17,7 +17,7 @@
 
     <servlet>
         <servlet-name>LoginServlet</servlet-name>
-        <servlet-class>com.example.servlet.LoginServlet</servlet-class>
+        <servlet-class>com.backend.LoginServlet</servlet-class>
     </servlet>
 
     <servlet-mapping>
